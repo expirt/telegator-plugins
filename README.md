@@ -3,10 +3,10 @@
 Auto-updated `extera-plugins.json` (schema v1) aggregator collecting public **exteraGram / exteraless / Telegator** `.plugin` files and `extera-plugins.json` indexes from across GitHub.
 
 ## Stats
-- **Total unique plugins indexed:** `653` (`653` in compact `extera-plugins.json`, `399,342 bytes`)
+- **Total unique plugins indexed:** `635` (`635` in compact `extera-plugins.json`, `386,689 bytes`)
 - **Full uncapped index:** [`extera-plugins-full.json`](./extera-plugins-full.json)
-- **GitHub repositories with plugins:** `114`
-- **Last updated:** `2026-12-26T15:12:00Z`
+- **GitHub repositories with plugins:** `100`
+- **Last updated:** `2026-12-27T11:03:13Z`
 
 ## How to Use
 Add this repository URL directly inside **Telegator → Plugins → Plugin Catalog** (or any exteraGram-compatible catalog reader):
@@ -23,52 +23,45 @@ Plugins are aggregated automatically from third-party public repositories and ar
 ## Top Indexed Repositories (up to 60 shown; see [`sources.json`](./sources.json))
 | Repository | Stars | Plugins | Has `extera-plugins.json` | Updated |
 | :--- | :---: | :---: | :---: | :---: |
-| [MirrlyDev/MirrlyGram](https://github.com/MirrlyDev/MirrlyGram) | 37 | 1 | no | 2026-12-23 |
 | [pengvench/MTProxyAutoSwitch](https://github.com/pengvench/MTProxyAutoSwitch) | 36 | 1 | no | 2026-09-04 |
 | [MKultra6969/MKfakepayment](https://github.com/MKultra6969/MKfakepayment) | 31 | 1 | no | 2026-05-09 |
 | [neosay-dev/VoidGram](https://github.com/neosay-dev/VoidGram) | 29 | 5 | no | 2026-12-13 |
-| [Kirillka645/KupuProxy](https://github.com/Kirillka645/KupuProxy) | 20 | 1 | no | 2026-12-26 |
+| [Kirillka645/KupuProxy](https://github.com/Kirillka645/KupuProxy) | 20 | 1 | no | 2026-12-27 |
 | [mr-Vestr/plugins](https://github.com/mr-Vestr/plugins) | 14 | 1 | no | 2026-11-18 |
+| [anglezz-awp/PixelGram](https://github.com/anglezz-awp/PixelGram) | 12 | 2 | no | 2026-12-26 |
 | [Th3Nekit/Th3ProxyTools](https://github.com/Th3Nekit/Th3ProxyTools) | 8 | 1 | no | 2026-10-19 |
 | [fan-world-me/extragram_plugins](https://github.com/fan-world-me/extragram_plugins) | 7 | 52 | no | 2026-10-20 |
 | [corerudo/for-vibecoders](https://github.com/corerudo/for-vibecoders) | 7 | 7 | no | 2026-12-13 |
-| [ANT1VEN0M/Bunker-Auto-Engine](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) | 7 | 3 | yes | 2026-12-26 |
+| [ANT1VEN0M/Bunker-Auto-Engine](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) | 7 | 3 | yes | 2026-12-27 |
 | [mihailkotovski/text-animation](https://github.com/mihailkotovski/text-animation) | 5 | 1 | no | 2026-10-17 |
 | [MKultra6969/MK_OlbanskiyLang](https://github.com/MKultra6969/MK_OlbanskiyLang) | 5 | 1 | no | 2025-06-17 |
 | [py-sato/Privacy-Cleaner](https://github.com/py-sato/Privacy-Cleaner) | 5 | 1 | no | 2026-11-12 |
 | [priyanikkk/YiliGram](https://github.com/priyanikkk/YiliGram) | 4 | 9 | no | 2026-12-21 |
 | [AlexeiCrystal/extera-plugins](https://github.com/AlexeiCrystal/extera-plugins) | 4 | 3 | no | 2026-11-18 |
 | [The-MoonTg-project/extera-plugins](https://github.com/The-MoonTg-project/extera-plugins) | 3 | 2 | no | 2025-06-15 |
-| [L0lopop/Link-Guard](https://github.com/L0lopop/Link-Guard) | 3 | 1 | no | 2026-12-01 |
 | [ImCloviie/whitegram](https://github.com/ImCloviie/whitegram) | 2 | 6 | no | 2026-12-23 |
 | [ByeBye-Bym/AyuGramDesktop-Plagin](https://github.com/ByeBye-Bym/AyuGramDesktop-Plagin) | 2 | 2 | no | 2026-10-25 |
 | [Altuskhins/AltyLib](https://github.com/Altuskhins/AltyLib) | 2 | 1 | no | 2025-10-08 |
 | [sisubak/ExtremeGram](https://github.com/sisubak/ExtremeGram) | 2 | 1 | no | 2026-12-25 |
 | [makarworld/awesome-telegram-plugins](https://github.com/makarworld/awesome-telegram-plugins) | 1 | 23 | no | 2026-07-27 |
 | [BroZYTnikkkk/succubus-player](https://github.com/BroZYTnikkkk/succubus-player) | 1 | 12 | no | 2026-12-25 |
-| [ljili1/nagramxf-plugin](https://github.com/ljili1/nagramxf-plugin) | 1 | 10 | no | 2026-10-08 |
 | [dj-darxel/extera-plugins](https://github.com/dj-darxel/extera-plugins) | 1 | 6 | yes | 2026-12-19 |
 | [Bluscream/exdesktop-plugins](https://github.com/Bluscream/exdesktop-plugins) | 1 | 5 | no | 2026-12-26 |
 | [thehelpfromthevoid/AyuGram-plugins](https://github.com/thehelpfromthevoid/AyuGram-plugins) | 1 | 3 | no | 2026-11-30 |
 | [Delliaf/exteraGram-chat-export-ai](https://github.com/Delliaf/exteraGram-chat-export-ai) | 1 | 2 | yes | 2026-12-11 |
 | [demoonmode/HostBot](https://github.com/demoonmode/HostBot) | 1 | 1 | no | 2026-12-25 |
-| [Fiudeus/morsegram](https://github.com/Fiudeus/morsegram) | 1 | 1 | no | 2026-03-21 |
 | [FlaiGame1/AERIS](https://github.com/FlaiGame1/AERIS) | 1 | 1 | no | 2026-11-05 |
 | [iiankyha/hikka-module](https://github.com/iiankyha/hikka-module) | 1 | 1 | no | 2025-07-23 |
 | [K3NOXOFFICIAL/exteragram-plugins](https://github.com/K3NOXOFFICIAL/exteragram-plugins) | 1 | 1 | no | 2026-12-17 |
-| [marwintg12-wq/M-Gram-Plugin](https://github.com/marwintg12-wq/M-Gram-Plugin) | 1 | 1 | yes | 2026-11-05 |
 | [Ovolsan/Chat-tags](https://github.com/Ovolsan/Chat-tags) | 1 | 1 | no | 2026-10-28 |
-| [realheckerrr-bit/ReExt](https://github.com/realheckerrr-bit/ReExt) | 1 | 1 | no | 2026-12-26 |
 | [vederl/MarwoGram](https://github.com/vederl/MarwoGram) | 1 | 1 | no | 2026-12-22 |
 | [Wuzhenshi8874/ayu-webdav-backup](https://github.com/Wuzhenshi8874/ayu-webdav-backup) | 1 | 1 | no | 2026-12-26 |
-| [Zirconium-22146/LinkiGram-Legacy](https://github.com/Zirconium-22146/LinkiGram-Legacy) | 1 | 1 | no | 2026-12-25 |
 | [packit-repos/packit-testovoe](https://github.com/packit-repos/packit-testovoe) | 0 | 342 | no | 2026-08-01 |
 | [Perdonus/ModMaker](https://github.com/Perdonus/ModMaker) | 0 | 66 | no | 2026-02-04 |
 | [FonarikApp/FonarikApp](https://github.com/FonarikApp/FonarikApp) | 0 | 31 | no | 2026-10-13 |
 | [criingeberry1/exteragram-plugins2](https://github.com/criingeberry1/exteragram-plugins2) | 0 | 16 | no | 2026-05-18 |
 | [koresent/tg-plugins](https://github.com/koresent/tg-plugins) | 0 | 16 | yes | 2026-11-20 |
 | [cryptexctl/psiphon](https://github.com/cryptexctl/psiphon) | 0 | 15 | no | 2025-05-25 |
-| [nikitalincoln123-art/telegrams-plugins-themes](https://github.com/nikitalincoln123-art/telegrams-plugins-themes) | 0 | 11 | no | 2026-12-08 |
 | [l9CObZbx/ayugram-plugins](https://github.com/l9CObZbx/ayugram-plugins) | 0 | 10 | yes | 2026-12-20 |
 | [zzzzzllllllaaaa/extera-plugins](https://github.com/zzzzzllllllaaaa/extera-plugins) | 0 | 8 | yes | 2026-12-09 |
 | [BooperFlow/ayugram-nano-premium](https://github.com/BooperFlow/ayugram-nano-premium) | 0 | 7 | yes | 2026-12-11 |
@@ -76,13 +69,20 @@ Plugins are aggregated automatically from third-party public repositories and ar
 | [Quenby03/exteragram-voice-to-text](https://github.com/Quenby03/exteragram-voice-to-text) | 0 | 6 | yes | 2026-11-22 |
 | [lyaaz/exteraGram-plugins](https://github.com/lyaaz/exteraGram-plugins) | 0 | 5 | no | 2026-12-05 |
 | [mastermindexperience/oxigram-ayu](https://github.com/mastermindexperience/oxigram-ayu) | 0 | 5 | no | 2026-12-19 |
+| [Vladislav290/veilgram-desktop](https://github.com/Vladislav290/veilgram-desktop) | 0 | 5 | no | 2026-12-27 |
+| [andrei79432-boop/extera-plugins](https://github.com/andrei79432-boop/extera-plugins) | 0 | 4 | yes | 2026-12-27 |
 | [Aoki222/tdl-plugin](https://github.com/Aoki222/tdl-plugin) | 0 | 4 | yes | 2026-12-18 |
 | [chizumeiji/ExteraPlugins](https://github.com/chizumeiji/ExteraPlugins) | 0 | 4 | no | 2026-07-29 |
 | [Fussymarmot/RubyPlugins_exteraGram](https://github.com/Fussymarmot/RubyPlugins_exteraGram) | 0 | 4 | no | 2026-12-25 |
 | [immat0x1/extera-plugins-test](https://github.com/immat0x1/extera-plugins-test) | 0 | 4 | yes | 2026-11-02 |
 | [it1one454/Chuvakplugins](https://github.com/it1one454/Chuvakplugins) | 0 | 4 | no | 2026-12-23 |
-| [J3R0M3FXM/TenseiGram-Plugins](https://github.com/J3R0M3FXM/TenseiGram-Plugins) | 0 | 4 | no | 2026-12-26 |
+| [J3R0M3FXM/TenseiGram-Plugins](https://github.com/J3R0M3FXM/TenseiGram-Plugins) | 0 | 4 | no | 2026-12-27 |
 | [FoxCoderGit/exteragram-plugin-manual](https://github.com/FoxCoderGit/exteragram-plugin-manual) | 0 | 3 | no | 2026-12-25 |
+| [mmmm093/AyuGram-Floating-Audio](https://github.com/mmmm093/AyuGram-Floating-Audio) | 0 | 3 | no | 2026-11-18 |
+| [Yuyaniel/exteraless-plugins](https://github.com/Yuyaniel/exteraless-plugins) | 0 | 3 | no | 2026-10-12 |
+| [90Sawat/auto-otvet](https://github.com/90Sawat/auto-otvet) | 0 | 2 | yes | 2026-12-15 |
+| [cafb985-dev/JeremiahPlugins](https://github.com/cafb985-dev/JeremiahPlugins) | 0 | 2 | yes | 2026-12-13 |
+| [chaos1437/otp-secure-chat](https://github.com/chaos1437/otp-secure-chat) | 0 | 2 | yes | 2026-12-19 |
 
 ## Public Telegram Plugin Channels (`channels.json`)
 Add these inside Plugin Catalog as public channel repos (no joining required):

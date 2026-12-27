@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-26T15:12:00Z",
-  "repo_count": 114,
+  "updated_at": "2026-12-27T11:03:13Z",
+  "repo_count": 100,
   "sources": [
-    {
-      "repo": "MirrlyDev/MirrlyGram",
-      "stars": 37,
-      "updated_at": "2026-12-23",
-      "plugins_found": 1,
-      "had_index": false
-    },
     {
       "repo": "pengvench/MTProxyAutoSwitch",
       "stars": 36,
@@ -33,7 +26,7 @@
     {
       "repo": "Kirillka645/KupuProxy",
       "stars": 20,
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "plugins_found": 1,
       "had_index": false
     },
@@ -42,6 +35,13 @@
       "stars": 14,
       "updated_at": "2026-11-18",
       "plugins_found": 1,
+      "had_index": false
+    },
+    {
+      "repo": "anglezz-awp/PixelGram",
+      "stars": 12,
+      "updated_at": "2026-12-26",
+      "plugins_found": 2,
       "had_index": false
     },
     {
@@ -68,7 +68,7 @@
     {
       "repo": "ANT1VEN0M/Bunker-Auto-Engine",
       "stars": 7,
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "plugins_found": 3,
       "had_index": true
     },
@@ -115,13 +115,6 @@
       "had_index": false
     },
     {
-      "repo": "L0lopop/Link-Guard",
-      "stars": 3,
-      "updated_at": "2026-12-01",
-      "plugins_found": 1,
-      "had_index": false
-    },
-    {
       "repo": "ImCloviie/whitegram",
       "stars": 2,
       "updated_at": "2026-12-23",
@@ -164,13 +157,6 @@
       "had_index": false
     },
     {
-      "repo": "ljili1/nagramxf-plugin",
-      "stars": 1,
-      "updated_at": "2026-10-08",
-      "plugins_found": 10,
-      "had_index": false
-    },
-    {
       "repo": "dj-darxel/extera-plugins",
       "stars": 1,
       "updated_at": "2026-12-19",
@@ -206,13 +192,6 @@
       "had_index": false
     },
     {
-      "repo": "Fiudeus/morsegram",
-      "stars": 1,
-      "updated_at": "2026-03-21",
-      "plugins_found": 1,
-      "had_index": false
-    },
-    {
       "repo": "FlaiGame1/AERIS",
       "stars": 1,
       "updated_at": "2026-11-05",
@@ -234,23 +213,9 @@
       "had_index": false
     },
     {
-      "repo": "marwintg12-wq/M-Gram-Plugin",
-      "stars": 1,
-      "updated_at": "2026-11-05",
-      "plugins_found": 1,
-      "had_index": true
-    },
-    {
       "repo": "Ovolsan/Chat-tags",
       "stars": 1,
       "updated_at": "2026-10-28",
-      "plugins_found": 1,
-      "had_index": false
-    },
-    {
-      "repo": "realheckerrr-bit/ReExt",
-      "stars": 1,
-      "updated_at": "2026-12-26",
       "plugins_found": 1,
       "had_index": false
     },
@@ -265,13 +230,6 @@
       "repo": "Wuzhenshi8874/ayu-webdav-backup",
       "stars": 1,
       "updated_at": "2026-12-26",
-      "plugins_found": 1,
-      "had_index": false
-    },
-    {
-      "repo": "Zirconium-22146/LinkiGram-Legacy",
-      "stars": 1,
-      "updated_at": "2026-12-25",
       "plugins_found": 1,
       "had_index": false
     },
@@ -315,13 +273,6 @@
       "stars": 0,
       "updated_at": "2025-05-25",
       "plugins_found": 15,
-      "had_index": false
-    },
-    {
-      "repo": "nikitalincoln123-art/telegrams-plugins-themes",
-      "stars": 0,
-      "updated_at": "2026-12-08",
-      "plugins_found": 11,
       "had_index": false
     },
     {
@@ -374,6 +325,20 @@
       "had_index": false
     },
     {
+      "repo": "Vladislav290/veilgram-desktop",
+      "stars": 0,
+      "updated_at": "2026-12-27",
+      "plugins_found": 5,
+      "had_index": false
+    },
+    {
+      "repo": "andrei79432-boop/extera-plugins",
+      "stars": 0,
+      "updated_at": "2026-12-27",
+      "plugins_found": 4,
+      "had_index": true
+    },
+    {
       "repo": "Aoki222/tdl-plugin",
       "stars": 0,
       "updated_at": "2026-12-18",
@@ -411,7 +376,7 @@
     {
       "repo": "J3R0M3FXM/TenseiGram-Plugins",
       "stars": 0,
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "plugins_found": 4,
       "had_index": false
     },
@@ -430,13 +395,6 @@
       "had_index": false
     },
     {
-      "repo": "romastefale/TR3",
-      "stars": 0,
-      "updated_at": "2026-10-22",
-      "plugins_found": 3,
-      "had_index": false
-    },
-    {
       "repo": "Yuyaniel/exteraless-plugins",
       "stars": 0,
       "updated_at": "2026-10-12",
@@ -447,13 +405,6 @@
       "repo": "90Sawat/auto-otvet",
       "stars": 0,
       "updated_at": "2026-12-15",
-      "plugins_found": 2,
-      "had_index": true
-    },
-    {
-      "repo": "andrei79432-boop/extera-plugins",
-      "stars": 0,
-      "updated_at": "2026-12-26",
       "plugins_found": 2,
       "had_index": true
     },
@@ -507,9 +458,23 @@
       "had_index": false
     },
     {
+      "repo": "JADOO1234/Ayugram-Plugin",
+      "stars": 0,
+      "updated_at": "2026-12-27",
+      "plugins_found": 2,
+      "had_index": true
+    },
+    {
       "repo": "lyvex0/secret_account_switcher",
       "stars": 0,
       "updated_at": "2026-12-25",
+      "plugins_found": 2,
+      "had_index": true
+    },
+    {
+      "repo": "lyydhy/exteragram-plugins",
+      "stars": 0,
+      "updated_at": "2026-12-27",
       "plugins_found": 2,
       "had_index": true
     },
@@ -577,13 +542,6 @@
       "had_index": true
     },
     {
-      "repo": "vitkodavid635-sketch/nexus-test.",
-      "stars": 0,
-      "updated_at": "2026-11-15",
-      "plugins_found": 2,
-      "had_index": true
-    },
-    {
       "repo": "WizKids-cell/GiftVision",
       "stars": 0,
       "updated_at": "2026-12-05",
@@ -595,13 +553,6 @@
       "stars": 0,
       "updated_at": "2026-12-26",
       "plugins_found": 2,
-      "had_index": false
-    },
-    {
-      "repo": "ahvha7600-beep/game-activity-plugin",
-      "stars": 0,
-      "updated_at": "2026-02-03",
-      "plugins_found": 1,
       "had_index": false
     },
     {
@@ -619,13 +570,6 @@
       "had_index": false
     },
     {
-      "repo": "BadPrivacyclub/exteragram-plugin-scanner",
-      "stars": 0,
-      "updated_at": "2026-12-10",
-      "plugins_found": 1,
-      "had_index": false
-    },
-    {
       "repo": "Bluscream/staubsauger-exdesktop",
       "stars": 0,
       "updated_at": "2026-12-26",
@@ -633,37 +577,9 @@
       "had_index": false
     },
     {
-      "repo": "cccssssss123/tg-hotlist",
-      "stars": 0,
-      "updated_at": "2026-11-17",
-      "plugins_found": 1,
-      "had_index": false
-    },
-    {
       "repo": "Claude-opus-4-6-chan/Comment-Relay",
       "stars": 0,
       "updated_at": "2026-12-17",
-      "plugins_found": 1,
-      "had_index": false
-    },
-    {
-      "repo": "DedyaSergey/Smooth-Scroll-Plugin",
-      "stars": 0,
-      "updated_at": "2026-09-03",
-      "plugins_found": 1,
-      "had_index": false
-    },
-    {
-      "repo": "Falkorq/nyan-message",
-      "stars": 0,
-      "updated_at": "2026-12-26",
-      "plugins_found": 1,
-      "had_index": false
-    },
-    {
-      "repo": "firestarter1996/xf-topic-notifications",
-      "stars": 0,
-      "updated_at": "2026-12-10",
       "plugins_found": 1,
       "had_index": false
     },
@@ -678,13 +594,6 @@
       "repo": "Fraykiee/LotusGram",
       "stars": 0,
       "updated_at": "2026-12-17",
-      "plugins_found": 1,
-      "had_index": false
-    },
-    {
-      "repo": "itsv1eds/exitFy",
-      "stars": 0,
-      "updated_at": "2026-12-23",
       "plugins_found": 1,
       "had_index": false
     },
@@ -734,13 +643,6 @@
       "repo": "Pavel107493/exteraGram_Plugins",
       "stars": 0,
       "updated_at": "2026-02-13",
-      "plugins_found": 1,
-      "had_index": false
-    },
-    {
-      "repo": "perdub/NijikaGram",
-      "stars": 0,
-      "updated_at": "2026-11-29",
       "plugins_found": 1,
       "had_index": false
     },
