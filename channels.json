@@ -1,11 +1,9 @@
 {
-  "updated_at": "2026-12-28T12:56:31Z",
+  "updated_at": "2026-12-29T12:09:01Z",
   "channels": [
     "Altyplugins",
-    "altyplugins",
     "anivplugins",
     "ApplePlugins",
-    "AwesomeTelegramPlugins",
     "bleizixPlugins",
     "bsod4ik_plugins",
     "buligaEplugins",
@@ -25,13 +23,12 @@
     "ginqusPlugins",
     "HysteriaPlugins",
     "HzzzPlugins",
-    "ka1Plugins",
     "KangelPlugins",
     "kelynplugins",
     "kexolPlugins",
     "kissplugin",
-    "kvucoPlugins",
     "kvucoplugins",
+    "kvucoPlugins",
     "logicPlugins",
     "MaxExteraPlugins",
     "meeowPlugins",
@@ -46,7 +43,6 @@
     "plugin_ai",
     "PluginIDE",
     "PluginProject",
-    "pluginsc",
     "pulseplugin",
     "quantaplugins",
     "rei_plugins",
@@ -59,7 +55,6 @@
     "Sk0lovek_plugins",
     "TomokoPlugins",
     "useful_plugins",
-    "VibeSPluginS",
-    "yeplugin"
+    "VibeSPluginS"
   ]
 }
