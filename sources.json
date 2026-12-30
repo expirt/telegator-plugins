@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29T12:09:01Z",
-  "repo_count": 81,
+  "updated_at": "2026-12-30T11:42:15Z",
+  "repo_count": 85,
   "sources": [
     {
       "repo": "mr-Vestr/plugins",
-      "stars": 14,
-      "updated_at": "2026-12-28",
+      "stars": 15,
+      "updated_at": "2026-12-30",
       "plugins_found": 1,
       "had_index": false
     },
@@ -33,7 +33,7 @@
     {
       "repo": "ANT1VEN0M/Bunker-Auto-Engine",
       "stars": 7,
-      "updated_at": "2026-12-29",
+      "updated_at": "2026-12-30",
       "plugins_found": 3,
       "had_index": true
     },
@@ -194,8 +194,8 @@
     {
       "repo": "l9CObZbx/ayugram-plugins",
       "stars": 0,
-      "updated_at": "2026-12-20",
-      "plugins_found": 10,
+      "updated_at": "2026-12-30",
+      "plugins_found": 12,
       "had_index": true
     },
     {
@@ -262,6 +262,13 @@
       "had_index": false
     },
     {
+      "repo": "froz8n/extera-plugins",
+      "stars": 0,
+      "updated_at": "2026-12-29",
+      "plugins_found": 4,
+      "had_index": true
+    },
+    {
       "repo": "Fussymarmot/RubyPlugins_exteraGram",
       "stars": 0,
       "updated_at": "2026-12-25",
@@ -285,7 +292,7 @@
     {
       "repo": "J3R0M3FXM/TenseiGram-Plugins",
       "stars": 0,
-      "updated_at": "2026-12-29",
+      "updated_at": "2026-12-30",
       "plugins_found": 4,
       "had_index": false
     },
@@ -328,6 +335,13 @@
       "repo": "chaos1437/otp-secure-chat",
       "stars": 0,
       "updated_at": "2026-12-19",
+      "plugins_found": 2,
+      "had_index": true
+    },
+    {
+      "repo": "djparus/AyuGram-Plugins",
+      "stars": 0,
+      "updated_at": "2026-12-29",
       "plugins_found": 2,
       "had_index": true
     },
@@ -465,6 +479,13 @@
       "had_index": false
     },
     {
+      "repo": "koteey/exteraplugin-creator-skill",
+      "stars": 0,
+      "updated_at": "2026-12-29",
+      "plugins_found": 1,
+      "had_index": false
+    },
+    {
       "repo": "kozminA200/Plugins-exteragram",
       "stars": 0,
       "updated_at": "2026-12-13",
@@ -489,6 +510,13 @@
       "repo": "Nedomyzekant/extera-plugins",
       "stars": 0,
       "updated_at": "2026-12-10",
+      "plugins_found": 1,
+      "had_index": false
+    },
+    {
+      "repo": "opraqib/SamGram",
+      "stars": 0,
+      "updated_at": "2026-12-30",
       "plugins_found": 1,
       "had_index": false
     },
