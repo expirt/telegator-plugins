@@ -3,10 +3,10 @@
 Auto-updated `extera-plugins.json` (schema v1) aggregator collecting public **exteraGram / exteraless / Telegator** `.plugin` files and `extera-plugins.json` indexes from across GitHub.
 
 ## Stats
-- **Total unique plugins indexed:** `580` (`580` in compact `extera-plugins.json`, `356,344 bytes`)
+- **Total unique plugins indexed:** `605` (`605` in compact `extera-plugins.json`, `369,474 bytes`)
 - **Full uncapped index:** [`extera-plugins-full.json`](./extera-plugins-full.json)
-- **GitHub repositories with plugins:** `85`
-- **Last updated:** `2026-12-30T11:42:15Z`
+- **GitHub repositories with plugins:** `84`
+- **Last updated:** `2026-12-31T12:02:49Z`
 
 ## How to Use
 Add this repository URL directly inside **Telegator → Plugins → Plugin Catalog** (or any exteraGram-compatible catalog reader):
@@ -27,10 +27,9 @@ Plugins are aggregated automatically from third-party public repositories and ar
 | [Th3Nekit/Th3ProxyTools](https://github.com/Th3Nekit/Th3ProxyTools) | 8 | 1 | no | 2026-10-19 |
 | [fan-world-me/extragram_plugins](https://github.com/fan-world-me/extragram_plugins) | 7 | 52 | no | 2026-10-20 |
 | [corerudo/for-vibecoders](https://github.com/corerudo/for-vibecoders) | 7 | 7 | no | 2026-12-13 |
-| [ANT1VEN0M/Bunker-Auto-Engine](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) | 7 | 3 | yes | 2026-12-30 |
+| [ANT1VEN0M/Bunker-Auto-Engine](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) | 7 | 3 | yes | 2026-12-31 |
 | [MKultra6969/MK_OlbanskiyLang](https://github.com/MKultra6969/MK_OlbanskiyLang) | 5 | 1 | no | 2025-06-17 |
 | [py-sato/Privacy-Cleaner](https://github.com/py-sato/Privacy-Cleaner) | 5 | 1 | no | 2026-11-12 |
-| [priyanikkk/YiliGram](https://github.com/priyanikkk/YiliGram) | 4 | 9 | no | 2026-12-21 |
 | [AlexeiCrystal/extera-plugins](https://github.com/AlexeiCrystal/extera-plugins) | 4 | 3 | no | 2026-11-18 |
 | [The-MoonTg-project/extera-plugins](https://github.com/The-MoonTg-project/extera-plugins) | 3 | 2 | no | 2025-06-15 |
 | [ByeBye-Bym/AyuGramDesktop-Plagin](https://github.com/ByeBye-Bym/AyuGramDesktop-Plagin) | 2 | 2 | no | 2026-10-25 |
@@ -48,6 +47,7 @@ Plugins are aggregated automatically from third-party public repositories and ar
 | [Wuzhenshi8874/ayu-webdav-backup](https://github.com/Wuzhenshi8874/ayu-webdav-backup) | 1 | 1 | no | 2026-12-26 |
 | [packit-repos/packit-testovoe](https://github.com/packit-repos/packit-testovoe) | 0 | 342 | no | 2026-08-01 |
 | [Perdonus/ModMaker](https://github.com/Perdonus/ModMaker) | 0 | 66 | no | 2026-02-04 |
+| [rendonett/xogram](https://github.com/rendonett/xogram) | 0 | 35 | no | 2026-12-31 |
 | [criingeberry1/exteragram-plugins2](https://github.com/criingeberry1/exteragram-plugins2) | 0 | 16 | no | 2026-05-18 |
 | [koresent/tg-plugins](https://github.com/koresent/tg-plugins) | 0 | 16 | yes | 2026-11-20 |
 | [l9CObZbx/ayugram-plugins](https://github.com/l9CObZbx/ayugram-plugins) | 0 | 12 | yes | 2026-12-30 |
@@ -64,7 +64,7 @@ Plugins are aggregated automatically from third-party public repositories and ar
 | [Fussymarmot/RubyPlugins_exteraGram](https://github.com/Fussymarmot/RubyPlugins_exteraGram) | 0 | 4 | no | 2026-12-25 |
 | [immat0x1/extera-plugins-test](https://github.com/immat0x1/extera-plugins-test) | 0 | 4 | yes | 2026-11-02 |
 | [it1one454/Chuvakplugins](https://github.com/it1one454/Chuvakplugins) | 0 | 4 | no | 2026-12-23 |
-| [J3R0M3FXM/TenseiGram-Plugins](https://github.com/J3R0M3FXM/TenseiGram-Plugins) | 0 | 4 | no | 2026-12-30 |
+| [J3R0M3FXM/TenseiGram-Plugins](https://github.com/J3R0M3FXM/TenseiGram-Plugins) | 0 | 4 | no | 2026-12-31 |
 | [FoxCoderGit/exteragram-plugin-manual](https://github.com/FoxCoderGit/exteragram-plugin-manual) | 0 | 3 | no | 2026-12-25 |
 | [mmmm093/AyuGram-Floating-Audio](https://github.com/mmmm093/AyuGram-Floating-Audio) | 0 | 3 | no | 2026-11-18 |
 | [Yuyaniel/exteraless-plugins](https://github.com/Yuyaniel/exteraless-plugins) | 0 | 3 | no | 2026-10-12 |
@@ -73,7 +73,6 @@ Plugins are aggregated automatically from third-party public repositories and ar
 | [chaos1437/otp-secure-chat](https://github.com/chaos1437/otp-secure-chat) | 0 | 2 | yes | 2026-12-19 |
 | [djparus/AyuGram-Plugins](https://github.com/djparus/AyuGram-Plugins) | 0 | 2 | yes | 2026-12-29 |
 | [DKMiner/exteraGram-plugins](https://github.com/DKMiner/exteraGram-plugins) | 0 | 2 | yes | 2026-11-18 |
-| [Frilbin/custom-chats-plugin](https://github.com/Frilbin/custom-chats-plugin) | 0 | 2 | yes | 2026-12-16 |
 | [gqiktgeggg/stars-demo-plugin](https://github.com/gqiktgeggg/stars-demo-plugin) | 0 | 2 | yes | 2026-12-26 |
 | [honor70acounty-create/NFT-Gifts-Visual](https://github.com/honor70acounty-create/NFT-Gifts-Visual) | 0 | 2 | yes | 2026-12-09 |
 | [JADOO1234/Ayugram-Plugin](https://github.com/JADOO1234/Ayugram-Plugin) | 0 | 2 | yes | 2026-12-27 |
@@ -83,6 +82,7 @@ Plugins are aggregated automatically from third-party public repositories and ar
 | [mango-plugins/soundpad-plugin-for-exteragram](https://github.com/mango-plugins/soundpad-plugin-for-exteragram) | 0 | 2 | yes | 2026-11-07 |
 | [MOSSADos/ne-extera](https://github.com/MOSSADos/ne-extera) | 0 | 2 | no | 2026-09-28 |
 | [MrMcSnow/ayugram-ai-plugins](https://github.com/MrMcSnow/ayugram-ai-plugins) | 0 | 2 | yes | 2026-12-04 |
+| [OmniTomeMedia/Forward-Plus](https://github.com/OmniTomeMedia/Forward-Plus) | 0 | 2 | yes | 2026-12-24 |
 
 ## Public Telegram Plugin Channels (`channels.json`)
 Add these inside Plugin Catalog as public channel repos (no joining required):
@@ -112,8 +112,8 @@ Add these inside Plugin Catalog as public channel repos (no joining required):
 - `@kelynplugins` (`https://t.me/kelynplugins`)
 - `@kexolPlugins` (`https://t.me/kexolPlugins`)
 - `@kissplugin` (`https://t.me/kissplugin`)
-- `@kvucoplugins` (`https://t.me/kvucoplugins`)
 - `@kvucoPlugins` (`https://t.me/kvucoPlugins`)
+- `@kvucoplugins` (`https://t.me/kvucoplugins`)
 - `@logicPlugins` (`https://t.me/logicPlugins`)
 - `@MaxExteraPlugins` (`https://t.me/MaxExteraPlugins`)
 - `@meeowPlugins` (`https://t.me/meeowPlugins`)

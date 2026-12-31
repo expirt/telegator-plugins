@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T11:42:15Z",
-  "repo_count": 85,
+  "updated_at": "2026-12-31T12:02:49Z",
+  "repo_count": 84,
   "sources": [
     {
       "repo": "mr-Vestr/plugins",
@@ -33,7 +33,7 @@
     {
       "repo": "ANT1VEN0M/Bunker-Auto-Engine",
       "stars": 7,
-      "updated_at": "2026-12-30",
+      "updated_at": "2026-12-31",
       "plugins_found": 3,
       "had_index": true
     },
@@ -49,13 +49,6 @@
       "stars": 5,
       "updated_at": "2026-11-12",
       "plugins_found": 1,
-      "had_index": false
-    },
-    {
-      "repo": "priyanikkk/YiliGram",
-      "stars": 4,
-      "updated_at": "2026-12-21",
-      "plugins_found": 9,
       "had_index": false
     },
     {
@@ -178,6 +171,13 @@
       "had_index": false
     },
     {
+      "repo": "rendonett/xogram",
+      "stars": 0,
+      "updated_at": "2026-12-31",
+      "plugins_found": 35,
+      "had_index": false
+    },
+    {
       "repo": "criingeberry1/exteragram-plugins2",
       "stars": 0,
       "updated_at": "2026-05-18",
@@ -292,7 +292,7 @@
     {
       "repo": "J3R0M3FXM/TenseiGram-Plugins",
       "stars": 0,
-      "updated_at": "2026-12-30",
+      "updated_at": "2026-12-31",
       "plugins_found": 4,
       "had_index": false
     },
@@ -349,13 +349,6 @@
       "repo": "DKMiner/exteraGram-plugins",
       "stars": 0,
       "updated_at": "2026-11-18",
-      "plugins_found": 2,
-      "had_index": true
-    },
-    {
-      "repo": "Frilbin/custom-chats-plugin",
-      "stars": 0,
-      "updated_at": "2026-12-16",
       "plugins_found": 2,
       "had_index": true
     },
@@ -493,13 +486,6 @@
       "had_index": false
     },
     {
-      "repo": "mf9whrfg/extera-chat-pulse",
-      "stars": 0,
-      "updated_at": "2026-12-23",
-      "plugins_found": 1,
-      "had_index": false
-    },
-    {
       "repo": "mustafo002/ExteraPlugins",
       "stars": 0,
       "updated_at": "2026-11-29",
@@ -563,6 +549,13 @@
       "had_index": false
     },
     {
+      "repo": "swittyy/exteragram-motion-blur",
+      "stars": 0,
+      "updated_at": "2026-12-30",
+      "plugins_found": 1,
+      "had_index": false
+    },
+    {
       "repo": "ThreepleS/exteragram-chat-stats",
       "stars": 0,
       "updated_at": "2026-12-15",
@@ -586,7 +579,7 @@
     {
       "repo": "Unentacu/Ayugram-plugin-Profile-Inspector",
       "stars": 0,
-      "updated_at": "2026-12-11",
+      "updated_at": "2026-12-30",
       "plugins_found": 1,
       "had_index": false
     },
