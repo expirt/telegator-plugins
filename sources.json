@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:02:49Z",
+  "updated_at": "2027-01-01T12:19:59Z",
   "repo_count": 84,
   "sources": [
     {
@@ -10,17 +10,17 @@
       "had_index": false
     },
     {
+      "repo": "fan-world-me/extragram_plugins",
+      "stars": 8,
+      "updated_at": "2026-10-20",
+      "plugins_found": 52,
+      "had_index": false
+    },
+    {
       "repo": "Th3Nekit/Th3ProxyTools",
       "stars": 8,
       "updated_at": "2026-10-19",
       "plugins_found": 1,
-      "had_index": false
-    },
-    {
-      "repo": "fan-world-me/extragram_plugins",
-      "stars": 7,
-      "updated_at": "2026-10-20",
-      "plugins_found": 52,
       "had_index": false
     },
     {
@@ -33,7 +33,7 @@
     {
       "repo": "ANT1VEN0M/Bunker-Auto-Engine",
       "stars": 7,
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "plugins_found": 3,
       "had_index": true
     },
@@ -75,7 +75,7 @@
     {
       "repo": "BroZYTnikkkk/succubus-player",
       "stars": 1,
-      "updated_at": "2026-12-25",
+      "updated_at": "2027-01-01",
       "plugins_found": 12,
       "had_index": false
     },
@@ -164,6 +164,13 @@
       "had_index": false
     },
     {
+      "repo": "Magic404-101/my-extera-plugins",
+      "stars": 0,
+      "updated_at": "2026-12-31",
+      "plugins_found": 75,
+      "had_index": true
+    },
+    {
       "repo": "Perdonus/ModMaker",
       "stars": 0,
       "updated_at": "2026-02-04",
@@ -173,7 +180,7 @@
     {
       "repo": "rendonett/xogram",
       "stars": 0,
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "plugins_found": 35,
       "had_index": false
     },
@@ -250,7 +257,7 @@
     {
       "repo": "Aoki222/tdl-plugin",
       "stars": 0,
-      "updated_at": "2026-12-18",
+      "updated_at": "2027-01-01",
       "plugins_found": 4,
       "had_index": true
     },
@@ -321,13 +328,6 @@
       "repo": "90Sawat/auto-otvet",
       "stars": 0,
       "updated_at": "2026-12-15",
-      "plugins_found": 2,
-      "had_index": true
-    },
-    {
-      "repo": "cafb985-dev/JeremiahPlugins",
-      "stars": 0,
-      "updated_at": "2026-12-13",
       "plugins_found": 2,
       "had_index": true
     },
@@ -433,6 +433,13 @@
       "repo": "qwizzzz0/AyuBirthdays",
       "stars": 0,
       "updated_at": "2026-12-04",
+      "plugins_found": 2,
+      "had_index": true
+    },
+    {
+      "repo": "Rafflie-CH/rafz-plugins",
+      "stars": 0,
+      "updated_at": "2027-01-01",
       "plugins_found": 2,
       "had_index": true
     },
@@ -552,13 +559,6 @@
       "repo": "swittyy/exteragram-motion-blur",
       "stars": 0,
       "updated_at": "2026-12-30",
-      "plugins_found": 1,
-      "had_index": false
-    },
-    {
-      "repo": "ThreepleS/exteragram-chat-stats",
-      "stars": 0,
-      "updated_at": "2026-12-15",
       "plugins_found": 1,
       "had_index": false
     },
