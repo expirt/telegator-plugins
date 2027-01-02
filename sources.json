@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T12:19:59Z",
-  "repo_count": 84,
+  "updated_at": "2027-01-02T11:14:46Z",
+  "repo_count": 85,
   "sources": [
     {
       "repo": "mr-Vestr/plugins",
@@ -33,7 +33,7 @@
     {
       "repo": "ANT1VEN0M/Bunker-Auto-Engine",
       "stars": 7,
-      "updated_at": "2027-01-01",
+      "updated_at": "2027-01-02",
       "plugins_found": 3,
       "had_index": true
     },
@@ -66,16 +66,9 @@
       "had_index": false
     },
     {
-      "repo": "ByeBye-Bym/AyuGramDesktop-Plagin",
-      "stars": 2,
-      "updated_at": "2026-10-25",
-      "plugins_found": 2,
-      "had_index": false
-    },
-    {
       "repo": "BroZYTnikkkk/succubus-player",
       "stars": 1,
-      "updated_at": "2027-01-01",
+      "updated_at": "2027-01-02",
       "plugins_found": 12,
       "had_index": false
     },
@@ -118,13 +111,6 @@
       "repo": "Fiudeus/morsegram",
       "stars": 1,
       "updated_at": "2026-03-21",
-      "plugins_found": 1,
-      "had_index": false
-    },
-    {
-      "repo": "FlaiGame1/AERIS",
-      "stars": 1,
-      "updated_at": "2026-11-05",
       "plugins_found": 1,
       "had_index": false
     },
@@ -180,7 +166,7 @@
     {
       "repo": "rendonett/xogram",
       "stars": 0,
-      "updated_at": "2027-01-01",
+      "updated_at": "2027-01-02",
       "plugins_found": 35,
       "had_index": false
     },
@@ -204,6 +190,13 @@
       "updated_at": "2026-12-30",
       "plugins_found": 12,
       "had_index": true
+    },
+    {
+      "repo": "VladPiter/exteragram-plugins",
+      "stars": 0,
+      "updated_at": "2027-01-02",
+      "plugins_found": 9,
+      "had_index": false
     },
     {
       "repo": "zzzzzllllllaaaa/extera-plugins",
@@ -234,6 +227,13 @@
       "had_index": true
     },
     {
+      "repo": "Rafflie-CH/rafz-plugins",
+      "stars": 0,
+      "updated_at": "2027-01-02",
+      "plugins_found": 6,
+      "had_index": true
+    },
+    {
       "repo": "lyaaz/exteraGram-plugins",
       "stars": 0,
       "updated_at": "2026-12-27",
@@ -257,7 +257,7 @@
     {
       "repo": "Aoki222/tdl-plugin",
       "stars": 0,
-      "updated_at": "2027-01-01",
+      "updated_at": "2027-01-02",
       "plugins_found": 4,
       "had_index": true
     },
@@ -423,23 +423,9 @@
       "had_index": true
     },
     {
-      "repo": "pythonistavp2/chat-parser",
-      "stars": 0,
-      "updated_at": "2026-12-20",
-      "plugins_found": 2,
-      "had_index": false
-    },
-    {
       "repo": "qwizzzz0/AyuBirthdays",
       "stars": 0,
       "updated_at": "2026-12-04",
-      "plugins_found": 2,
-      "had_index": true
-    },
-    {
-      "repo": "Rafflie-CH/rafz-plugins",
-      "stars": 0,
-      "updated_at": "2027-01-01",
       "plugins_found": 2,
       "had_index": true
     },
@@ -465,9 +451,9 @@
       "had_index": false
     },
     {
-      "repo": "AnCraite/ayugram-focus-plugin",
+      "repo": "cc5027754-gif/TagLock",
       "stars": 0,
-      "updated_at": "2026-10-27",
+      "updated_at": "2027-01-02",
       "plugins_found": 1,
       "had_index": false
     },
@@ -477,6 +463,20 @@
       "updated_at": "2026-12-17",
       "plugins_found": 1,
       "had_index": false
+    },
+    {
+      "repo": "cruzann/ayugram-plugins",
+      "stars": 0,
+      "updated_at": "2027-01-02",
+      "plugins_found": 1,
+      "had_index": false
+    },
+    {
+      "repo": "h52840341-creator/TypingPlugins",
+      "stars": 0,
+      "updated_at": "2027-01-01",
+      "plugins_found": 1,
+      "had_index": true
     },
     {
       "repo": "koteey/exteraplugin-creator-skill",
@@ -559,6 +559,13 @@
       "repo": "swittyy/exteragram-motion-blur",
       "stars": 0,
       "updated_at": "2026-12-30",
+      "plugins_found": 1,
+      "had_index": false
+    },
+    {
+      "repo": "the34kip/ProxyAuto",
+      "stars": 0,
+      "updated_at": "2027-01-02",
       "plugins_found": 1,
       "had_index": false
     },
